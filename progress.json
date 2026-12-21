@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:01:55.985Z",
+  "generated_at": "2026-12-21T04:38:18.010Z",
   "items": {
     "problem:941": {
       "kind": "problem",
@@ -11,6 +11,19 @@
       "path": "problems/0941-build-vocabulary-from-token-list",
       "first_solved_at": "2026-12-21T04:00:00.944Z",
       "last_pushed_at": "2026-12-21T04:01:55.223Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:942": {
+      "kind": "problem",
+      "id": "942",
+      "title": "Simple Word Tokenizer Encode and Decode",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/942",
+      "path": "problems/0942-simple-word-tokenizer-encode-and-decode",
+      "first_solved_at": "2026-12-21T04:38:17.291Z",
+      "last_pushed_at": "2026-12-21T04:38:17.291Z",
       "language": "python",
       "lines": 12
     }
