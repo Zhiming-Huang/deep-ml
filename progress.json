@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:07:49.207Z",
+  "generated_at": "2026-12-22T05:25:15.645Z",
   "items": {
     "problem:941": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-21T05:07:48.418Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1034": {
+      "kind": "problem",
+      "id": "1034",
+      "title": "Chat Template Encoding for Instruct Models",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1034",
+      "path": "problems/1034-chat-template-encoding-for-instruct-models",
+      "first_solved_at": "2026-12-22T05:25:15.000Z",
+      "last_pushed_at": "2026-12-22T05:25:15.000Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
