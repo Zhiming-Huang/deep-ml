@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:25:15.645Z",
+  "generated_at": "2026-12-22T05:58:38.633Z",
   "items": {
     "problem:941": {
       "kind": "problem",
@@ -65,6 +65,19 @@
       "last_pushed_at": "2026-12-22T05:25:15.000Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:1065": {
+      "kind": "problem",
+      "id": "1065",
+      "title": "Custom Collate Function for Instruction Finetuning",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1065",
+      "path": "problems/1065-custom-collate-function-for-instruction-finetuning",
+      "first_solved_at": "2026-12-22T05:58:37.964Z",
+      "last_pushed_at": "2026-12-22T05:58:37.964Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
