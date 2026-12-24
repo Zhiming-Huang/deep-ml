@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
+**7** solved · 6 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tokenizer with Unknown and End-of-Text Tokens](https://www.deep-ml.com/problems/943) | easy | 2026-12-21 | [solution](problems/0943-tokenizer-with-unknown-and-end-of-text-tokens) |
 | [Chat Template Encoding for Instruct Models](https://www.deep-ml.com/problems/1034) | medium | 2026-12-22 | [solution](problems/1034-chat-template-encoding-for-instruct-models) |
 | [Custom Collate Function for Instruction Finetuning](https://www.deep-ml.com/problems/1065) | medium | 2026-12-22 | [solution](problems/1065-custom-collate-function-for-instruction-finetuning) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-24 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 
 ---
 
